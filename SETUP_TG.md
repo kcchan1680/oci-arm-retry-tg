@@ -15,7 +15,7 @@
 ## 第 1 步：開 Telegram Bot（約 5 分鐘）
 
 1. 喺 Telegram 搵 `@BotFather`，按 `/newbot`，跟指示改名
-2. 佢會畀你一串 token，格式似 `123456789:AAEhBOweik6ad9r_QXMENQjcrGbqCrK_anQ` —— 呢個就係 `TELEGRAM_BOT_TOKEN`
+2. 佢會畀你一串 token，格式係 <數字>:<英文字母同符號> —— 呢個就係 TELEGRAM_BOT_TOKEN
 3. 搵返你新開嘅 bot，按 `/start`，同佢講一句嘢（例如 `hi`）
 4. 喺瀏覽器開：`https://api.telegram.org/bot<你嘅 token>/getUpdates`
    - 搵 `chat` 入面嘅 `id`，例如 `123456789` —— 呢個就係 `TELEGRAM_CHAT_ID`
